@@ -28,7 +28,8 @@ A simple and user-friendly calculator application built using HTML, CSS, and Jav
 4. Start calculating!
 
 ## 👨‍💻 Author
-Your Name
+Anuj singh chandel
+
 
 ## 📄 License
 This project is open source and available for learning purposes.
